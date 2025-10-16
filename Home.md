@@ -5,6 +5,7 @@ You can start with these pages:
 # Getting Started
 
 - See main [README](https://github.com/snakers4/silero-stress/blob/master/README.md#fast-start)
+- See the [Configuration](https://github.com/snakers4/silero-stress/wiki/Configuration) section if you want to customize the behavior (CPU/GPU, stress toggles, `ё`-toggles, separate homosolver)
 
 # Quality and Metrics
 
