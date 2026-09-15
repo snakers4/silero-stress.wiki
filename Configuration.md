@@ -84,7 +84,7 @@ print(accentor.accentor(sample_sent, put_stress=True))
 
 В v1.5 появилась возможность добавлять собственные регулярные выражения или словосочетания/словоупотребления при парсинге омографов. Этим методом можно даже разрешать те омографы, которых изначально нет в списке поддерживаемых омографов.
 
-Для того, чтобы подключить собственные регулярки/словосочетания, нужно подготовить JSON-файлы по аналогии с `regex_example.json` и `phrases_example.json`.
+Для того, чтобы подключить собственные регулярки/словосочетания, нужно подготовить JSON-файлы по аналогии с [`regex_example.json`](https://github.com/snakers4/silero-stress/blob/master/src/silero_stress/data/regex_examples/regex_example.json) и [`phrases_example.json`](https://github.com/snakers4/silero-stress/blob/master/src/silero_stress/data/regex_examples/phrases_example.json).
 
 Затем, нужно "подключить" эти файлы в акцентор следующим образом:
 
